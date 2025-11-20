@@ -1,0 +1,74 @@
+# 依赖
+node_modules/
+# package-lock.json 通常应该提交到版本控制，以锁定依赖版本
+yarn.lock
+pnpm-lock.yaml
+
+# 环境变量
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env*.local
+
+# 日志文件
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# 测试覆盖率报告
+coverage/
+.nyc_output/
+*.lcov
+
+# 构建输出
+dist/
+build/
+*.tsbuildinfo
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE 和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+tmp/
+temp/
+
+# 运行时文件
+*.pid
+*.seed
+*.pid.lock
+
+# 调试文件
+.vscode-test/
+
+# 其他
+*.pem
+.cert/
+.ssl/
+
